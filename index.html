@@ -7,6 +7,7 @@
 .tabs{display:flex;gap:6px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:15px}.tab{background:#202024;border:1px solid #333236;border-radius:20px;color:#b9b4ba;padding:5px 14px;font-size:14px}.tab[aria-pressed=true]{background:#eee7db;border-color:#eee7db;color:#232023;font-weight:700}.tab:hover{border-color:#8c8378}.result{font-size:13px;color:#aaa5a9;margin-left:auto}.section{margin-top:24px}.secHead{display:flex;align-items:center;gap:10px;margin-bottom:12px}.secHead h3{margin:0;font-size:19px}.secHead small{font:13px var(--mono);color:#bab5ba}.secHead:after{content:"";flex:1;height:1px;background:#302e33}.tiermark{display:inline-grid;place-items:center;width:27px;height:25px;background:color-mix(in srgb,var(--tier) 9%,#1c1b1e);border:1px solid color-mix(in srgb,var(--tier) 38%,#1c1b1e);color:var(--tier);font:700 13px var(--mono);border-radius:5px}.t1{--tier:var(--green)}.t2{--tier:var(--blue)}.t3{--tier:var(--pink)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:8px}.card{display:flex;align-items:center;gap:11px;min-height:72px;position:relative;text-align:left;background:linear-gradient(115deg,#232326,#1c1c20 80%);border:1px solid #39373c;border-radius:9px;padding:8px 10px}.card:hover,.card:focus-visible,.card.selected{background:#302b25;border-color:#a78758}.thumb{width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;background:radial-gradient(ellipse at center,color-mix(in srgb,var(--tint,#b39e82) 23%,transparent),transparent 75%)}.thumb img{width:39px;height:39px}.cardtext{min-width:0;flex:1}.card strong{font-size:15px;line-height:1.35;display:block;overflow-wrap:anywhere}.card small{display:block;font-size:11px;color:#b4abb0;margin-top:3px;line-height:1.2}.dlc{display:inline-block;color:#ddc185;font:9px var(--mono);letter-spacing:.04em;border:1px solid #61543e;border-radius:3px;padding:1px 3px;vertical-align:middle;margin-left:4px}.empty{padding:45px 0;text-align:center;color:#c6bfc4}.empty button{color:var(--gold);text-decoration:underline}.shade{position:fixed;inset:0;background:#08070ac4;z-index:8;backdrop-filter:blur(3px)}[hidden]{display:none!important}
 #detail{position:fixed;z-index:9;border:1px solid #796446;border-radius:13px;box-shadow:0 16px 70px #000b;background:#222124;width:min(435px,calc(100vw - 20px));max-height:min(84vh,720px);overflow:auto;overscroll-behavior:contain;scrollbar-color:#675b4c #252226;color:#f4eee3}#detail.pinned{width:min(565px,calc(100vw - 24px));max-height:90dvh;left:50%!important;top:50%!important;transform:translate(-50%,-50%)}.dhead{display:flex;align-items:center;gap:12px;padding:16px 17px 13px;background:linear-gradient(110deg,#36302a,#272326);border-bottom:1px solid #443c37}.dhead .thumb{width:54px;height:54px;flex-basis:54px}.dhead img{width:50px;height:50px}.dhead h2{font-size:22px;margin:3px 0}.sub{font-size:12px;color:#bcb1a8}.x{align-self:flex-start;margin-left:auto;border:1px solid #51494a;border-radius:7px;min-height:31px;min-width:31px;color:#cfc6bd}.dbody{padding:15px 17px 18px}.dlabel{font-size:14px;color:var(--gold);font-weight:700;margin:0 0 8px}.group+.group{margin-top:16px}.line{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:6px 0;font-size:14px}.ingredient{display:inline-flex;align-items:center;gap:4px;background:#302d30;border:1px solid #4d474b;border-radius:6px;padding:3px 7px;color:#eee7de;font-size:13px}.ingredient:hover{border-color:var(--gold)}.ingredient img{width:22px;height:22px}.sep{font:13px var(--mono);color:#b9a68a}.routeid{color:#baafa6;font-size:12px;margin-right:2px}.branch{border-left:2px solid #66513b;padding-left:10px;margin:9px 0}.branch b{font-size:14px}.effect{font-size:15px;line-height:1.72;margin:4px 0;color:#e6dfda;white-space:pre-line;overflow-wrap:anywhere}.lvbar{display:flex;align-items:center;justify-content:space-between;gap:5px}.lvbar select{font-size:13px;border:1px solid #5a5049;border-radius:5px;color:#f1d7a2;background:#302b29;padding:3px}.footnote{font-size:12px;color:#aaa2a7;line-height:1.6;margin:9px 0 0}.return{margin-top:15px;color:var(--gold);font-size:14px;border-bottom:1px solid #8f714f}.emptyroute{font-size:14px;color:#c1b8bd;margin:0}
 @media(min-width:1500px){.grid{grid-template-columns:repeat(5,1fr)}}@media(max-width:950px){.layout{grid-template-columns:153px minmax(0,1fr);gap:20px}.grid{grid-template-columns:repeat(auto-fill,minmax(151px,1fr))}.brand small{display:none}.search{width:260px}.card{gap:5px}.hgrid{gap:4%}}@media(max-width:700px){.bar{height:52px}.brand{font-size:17px}.ver{font-size:11px}.hgrid{grid-template-columns:1fr;gap:16px;padding-block:19px}.hero h1{font-size:36px}.kicker{font-size:10px;margin-bottom:6px}.sample{max-width:none;padding:8px 12px;display:flex;gap:10px;align-items:center;justify-content:space-between}.sampletop span:last-child{display:none}.sampletop{font-size:12px}.sampleline{margin:0;flex:1;justify-content:flex-end;gap:7px}.sampleitem,.sampleitem:last-child{display:flex;gap:2px;font-size:12px}.sampleitem img,.sampleitem:last-child img{width:24px;height:24px}.sampleline b{font-size:14px}.layout{display:block;padding-top:15px}.rail{position:static;display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:16px}.railgroup{margin:0}.railgroup:first-child{display:flex;gap:5px}.filtertitle,.railfoot,.sym{display:none}.navrow{min-width:auto;width:auto;gap:5px;padding:6px 9px;margin:0;border-color:#39373b;font-size:14px}.navrow .count{font-size:11px}.sourceSel{font-size:13px;padding:6px}.tools{gap:9px;margin-bottom:10px}.tools h2{font-size:22px}.search{min-height:36px;width:min(55%,270px);padding:0 8px}.search input{font-size:13px}.search kbd{display:none}.tabs{gap:4px;padding-bottom:10px}.tab{padding:4px 10px;font-size:13px}.result{font-size:12px}.section{margin-top:19px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.card{min-height:64px;padding:5px}.card strong{font-size:14px}.card small{font-size:10px}.thumb{width:36px;height:36px;flex-basis:36px}.thumb img{width:33px;height:33px}.secHead{margin-bottom:9px}.secHead h3{font-size:17px}}@media(max-width:370px){.sampletop{display:none}.sampleline{justify-content:space-evenly}.ver{display:none}.wrap{padding-inline:12px}}
+#detail[inert],.shade[inert]{pointer-events:none}
 </style></head><body><header><div class="wrap bar"><div class="brand"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>球比伦战记 <small>BALL × PIT</small></div><span class="ver">STEAM BUILD · 25889270</span></div></header>
 <section class="hero"><div class="wrap hgrid"><div><p class="kicker">BALL × PIT / FUSION ATLAS</p><h1>合成图鉴</h1><p class="stats" id="stats"></p></div><button class="sample" id="sample" aria-label="查看黑洞的完整配方"><span class="sampletop"><span>黑洞的合成示例</span><span>FUSION RECIPE</span></span><span class="sampleline" id="sampleline"></span></button></div></section>
 <div class="wrap layout"><aside class="rail" aria-label="图鉴筛选"><div class="railgroup"><p class="filtertitle">图鉴分类</p><div id="kindNav" style="display:contents"></div></div><div class="railgroup"><label class="filtertitle" style="display:block" for="source">内容来源</label><select id="source" class="sourceSel"><option value="all">全部内容</option><option value="base">本体及免费更新</option><option value="dlc">仅 DLC</option></select></div><p class="railfoot">悬停查看效果与合成途径。点击条目可固定详情，并查看每件材料。</p></aside>
@@ -19,10 +20,17 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const tierNames=['全部','基础','二级合成','三级合成'], numerals=['','I','II','III'];
 const kindNames={ball:'小球',passive:'饰品'};
 const detail=$('detail'),shade=$('shade'),fine=matchMedia('(hover:hover) and (pointer:fine)');
-let kind='ball',tier=0,selected=null,pinned=false,anchor=null,origin=null,historyIds=[],level=0,hideTimer,ignoreFocus=false;
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let kind='ball',tier=0,selected=null,pinned=false,anchor=null,origin=null,historyIds=[],level=0,ignoreFocus=false;
+let detailAnimation, shadeAnimation;
 const img=x=>'<img alt="" src="'+x.icon+'">';
 const tag=x=>x.dlc?'<span class="dlc">DLC</span>':'';
-const btn=(x,attr='')=>'<button class="ingredient" data-go="'+x.id+'" '+attr+'>'+img(x)+esc(x.n)+'</button>';
+function ingredient(x) {
+ const label = img(x) + esc(x.n);
+ return pinned
+  ? '<button class="ingredient" data-go="' + x.id + '">' + label + '</button>'
+  : '<span class="ingredient">' + label + '</span>';
+}
 const pluralCount=k=>data.filter(x=>x.k===k).length;
 const sample=data.find(x=>x.en==='Black Hole');
 $('stats').innerHTML='<span><b>'+pluralCount('ball')+'</b> 种小球</span><em> / </em><span><b>'+pluralCount('passive')+'</b> 件饰品</span><em> / </em><span><b>'+data.reduce((s,x)=>s+x.w.length,0)+'</b> 条配方</span>';
@@ -37,10 +45,60 @@ function render(){
  $('tierTabs').innerHTML=tierNames.map((n,i)=>'<button class="tab" data-tier="'+i+'" aria-pressed="'+(tier===i)+'">'+n+'</button>').join('')+'<span class="result" aria-live="polite">'+list.length+' 项</span>';
  $('shelves').innerHTML=list.length?[3,2,1].map(t=>{let rows=list.filter(x=>x.t===t);if(!rows.length)return '';return '<section class="section t'+t+'"><div class="secHead"><span class="tiermark">'+numerals[t]+'</span><h3>'+tierNames[t]+'</h3><small>'+rows.length+'</small></div><div class="grid">'+rows.map(x=>'<button class="card" aria-haspopup="dialog" data-id="'+x.id+'" style="--tint:'+x.tint+'"><span class="thumb">'+img(x)+'</span><span class="cardtext"><strong>'+esc(x.n)+tag(x)+'</strong><small lang="en">'+esc(x.en)+'</small></span></button>').join('')+'</div></section>'}).join(''):'<div class="empty">当前分类没有匹配的条目。<br><button id="reset">清除筛选</button></div>';
 }
-function closeDetail(restore=false){
- clearTimeout(hideTimer);const old=origin;
- anchor?.classList.remove('selected');selected=null;anchor=null;pinned=false;origin=null;historyIds=[];detail.hidden=true;shade.hidden=true;document.body.style.overflow='';detail.classList.remove('pinned');
- if(restore&&old&&old.isConnected){ignoreFocus=true;old.focus({preventScroll:true});ignoreFocus=false}
+function canAnimateDetail() {
+ return !reducedMotion.matches && typeof detail.animate === 'function';
+}
+function detailFrame(visible, modal) {
+ const center = modal ? 'translate(-50%, -50%) ' : '';
+ const motion = visible ? 'translateY(0) scale(1)' : 'translateY(5px) scale(0.985)';
+ return {opacity: visible ? 1 : 0, transform: center + motion};
+}
+function stopDetailAnimations() {
+ detailAnimation?.cancel();
+ shadeAnimation?.cancel();
+ detailAnimation = shadeAnimation = null;
+}
+function hideDetail() {
+ detail.hidden = true;
+ shade.hidden = true;
+ detail.classList.remove('pinned');
+ stopDetailAnimations();
+}
+function closeDetail(restore=false) {
+ if (!selected) return;
+ const closingModal = pinned;
+ const previousOrigin = origin;
+ const animate = canAnimateDetail();
+ const style = animate ? getComputedStyle(detail) : null;
+ const start = style ? {opacity: style.opacity, transform: style.transform} : null;
+ const shadeOpacity = animate && closingModal ? getComputedStyle(shade).opacity : null;
+ stopDetailAnimations();
+
+ anchor?.classList.remove('selected');
+ selected = anchor = origin = null;
+ pinned = false;
+ historyIds = [];
+ detail.setAttribute('inert', '');
+ shade.setAttribute('inert', '');
+ detail.removeAttribute('aria-modal');
+ document.body.style.overflow = '';
+ if (restore && previousOrigin?.isConnected) {
+  ignoreFocus = true;
+  previousOrigin.focus({preventScroll: true});
+  ignoreFocus = false;
+ }
+
+ if (!animate) {
+  hideDetail();
+  return;
+ }
+ const timing = {duration: closingModal ? 130 : 90, easing: 'ease-in', fill: 'both'};
+ const exit = detail.animate([start, detailFrame(false, closingModal)], timing);
+ detailAnimation = exit;
+ exit.onfinish = () => {
+  if (detailAnimation === exit) hideDetail();
+ };
+ if (closingModal) shadeAnimation = shade.animate([{opacity: shadeOpacity}, {opacity: 0}], timing);
 }
 function place(){
  if(pinned||!anchor||detail.hidden)return;
@@ -50,37 +108,95 @@ function place(){
  detail.style.left=Math.round(left)+'px';detail.style.top=Math.round(top)+'px';
 }
 function routes(x){
- return x.w.map((w,j)=>'<div class="line">'+(x.w.length>1?'<span class="routeid">'+(j===0?'方案 1':'或 · '+(j+1))+'</span>':'')+w.map(id=>btn(byId.get(id))).join('<span class="sep">+</span>')+'</div>').join('');
+ return x.w.map((w,j)=>'<div class="line">'+(x.w.length>1?'<span class="routeid">'+(j===0?'方案 1':'或 · '+(j+1))+'</span>':'')+w.map(id=>ingredient(byId.get(id))).join('<span class="sep">+</span>')+'</div>').join('');
 }
 function showDetails(){
  const x=selected;if(!x)return;
  const deps=[],seen=new Set();
  function collect(obj){for(const id of obj.w.flat()){let m=byId.get(id);if(m.w.length&&!seen.has(id)){seen.add(id);deps.push(m);collect(m)}}}collect(x);
- const head='<div class="dhead"><span class="thumb" style="--tint:'+x.tint+'">'+img(x)+'</span><div><div class="sub">'+kindNames[x.k]+' · '+tierNames[x.t]+(x.dlc?' · DLC':'')+'</div><h2 id="detailname">'+esc(x.n)+'</h2><div class="sub" lang="en">'+esc(x.en)+'</div></div><button class="x" aria-label="关闭详情" data-close>×</button></div>';
+ const closeButton = pinned ? '<button class="x" aria-label="关闭详情" data-close>×</button>' : '';
+ const head='<div class="dhead"><span class="thumb" style="--tint:'+x.tint+'">'+img(x)+'</span><div><div class="sub">'+kindNames[x.k]+' · '+tierNames[x.t]+(x.dlc?' · DLC':'')+'</div><h2 id="detailname">'+esc(x.n)+'</h2><div class="sub" lang="en">'+esc(x.en)+'</div></div>'+closeButton+'</div>';
  const recipe='<div class="group"><h3 class="dlabel">合成途径</h3>'+(x.w.length?routes(x):'<p class="emptyroute">基础'+kindNames[x.k]+'，无前置配方。</p>')+'</div>';
  const mid=deps.length?'<div class="group"><h3 class="dlabel">中间材料怎么合成</h3>'+deps.map(m=>'<div class="branch"><b>'+esc(m.n)+'</b>'+routes(m)+'</div>').join('')+'</div>':'';
- const selector=x.fx.length>1?'<select id="lvl" aria-label="效果等级">'+x.fx.map((_,i)=>'<option value="'+i+'" '+(i===level?'selected':'')+'>'+(i+1)+' 级</option>').join('')+'</select>':'';
+ let selector = '';
+ if (x.fx.length > 1) {
+  selector = pinned
+   ? '<select id="lvl" aria-label="效果等级">'+x.fx.map((_,i)=>'<option value="'+i+'" '+(i===level?'selected':'')+'>'+(i+1)+' 级</option>').join('')+'</select>'
+   : '<span class="sub">1 级</span>';
+ }
  const effect='<div class="group"><div class="lvbar"><h3 class="dlabel">效果</h3>'+selector+'</div><p class="effect" id="effect">'+esc(x.fx[level])+'</p><p class="footnote">按物品等级显示基础数值。'+(x.note?' '+esc(x.note):'')+'</p></div>';
- const next=pinned&&x.next.length?'<div class="group"><h3 class="dlabel">可用于合成</h3><div class="line">'+x.next.map(id=>btn(byId.get(id))).join('')+'</div></div>':'';
+ const next=pinned&&x.next.length?'<div class="group"><h3 class="dlabel">可用于合成</h3><div class="line">'+x.next.map(id=>ingredient(byId.get(id))).join('')+'</div></div>':'';
  detail.innerHTML=head+'<div class="dbody">'+recipe+effect+mid+next+(historyIds.length?'<button class="return" data-back>返回上一件</button>':'')+'</div>';
  detail.setAttribute('aria-labelledby','detailname');detail.scrollTop=0;place();
 }
-function openEntry(x,lock,el){
- clearTimeout(hideTimer);if(!lock&&pinned)return;
- if(!pinned&&lock){origin=el||anchor;historyIds=[]}
- anchor?.classList.remove('selected');anchor=el||anchor;anchor?.classList.add('selected');selected=x;level=0;pinned=lock;
- shade.hidden=!pinned;detail.hidden=false;detail.classList.toggle('pinned',pinned);detail.setAttribute('role',pinned?'dialog':'region');if(pinned){detail.setAttribute('aria-modal','true');document.body.style.overflow='hidden'}else detail.removeAttribute('aria-modal');
- showDetails();if(pinned)detail.querySelector('[data-close]').focus({preventScroll:true});
+function openEntry(x,lock,el) {
+ if (!lock && pinned) return;
+ const opening = !selected || pinned !== lock;
+ if (opening) stopDetailAnimations();
+ if (!pinned && lock) {
+  origin = el || anchor;
+  historyIds = [];
+ }
+ anchor?.classList.remove('selected');
+ anchor = el || anchor;
+ anchor?.classList.add('selected');
+ selected = x;
+ level = 0;
+ pinned = lock;
+
+ shade.hidden = !pinned;
+ shade.toggleAttribute('inert', !pinned);
+ detail.hidden = false;
+ detail.toggleAttribute('inert', !pinned);
+ detail.classList.toggle('pinned', pinned);
+ detail.setAttribute('role', pinned ? 'dialog' : 'region');
+ if (pinned) {
+  detail.setAttribute('aria-modal', 'true');
+  document.body.style.overflow = 'hidden';
+ }
+ showDetails();
+
+ if (opening && canAnimateDetail()) {
+  const timing = {duration: pinned ? 170 : 130, easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)'};
+  detailAnimation = detail.animate([detailFrame(false, pinned), detailFrame(true, pinned)], timing);
+  if (pinned) shadeAnimation = shade.animate([{opacity: 0}, {opacity: 1}], timing);
+ }
+ if (pinned) detail.querySelector('[data-close]').focus({preventScroll: true});
 }
-function later(){clearTimeout(hideTimer);if(!pinned)hideTimer=setTimeout(()=>{if(!pinned&&!detail.matches(':hover')&&!detail.contains(document.activeElement))closeDetail()},230)}
-$('shelves').addEventListener('pointerover',e=>{const el=e.target.closest('[data-id]');if(!el||!fine.matches||e.pointerType==='touch')return;clearTimeout(hideTimer);if(!pinned&&(selected?.id!==+el.dataset.id||anchor!==el))openEntry(byId.get(+el.dataset.id),false,el)});
-$('shelves').addEventListener('pointerout',e=>{const el=e.target.closest('[data-id]');if(el&&!el.contains(e.relatedTarget))later()});
-$('shelves').addEventListener('focusin',e=>{const el=e.target.closest('[data-id]');if(!ignoreFocus&&fine.matches&&el&&!pinned)openEntry(byId.get(+el.dataset.id),false,el)});
-$('shelves').addEventListener('focusout',e=>{if(!detail.contains(e.relatedTarget))later()});
-$('shelves').addEventListener('click',e=>{const el=e.target.closest('[data-id]');if(el)openEntry(byId.get(+el.dataset.id),true,el);if(e.target.id==='reset'){$('source').value='all';tier=0;$('search').value='';render()}});
-detail.onpointerenter=()=>clearTimeout(hideTimer);detail.onpointerleave=later;
-detail.onclick=e=>{const go=e.target.closest('[data-go]');if(go){let old=selected.id;if(!pinned)openEntry(selected,true,anchor);historyIds.push(old);openEntry(byId.get(+go.dataset.go),true,anchor)}else if(e.target.closest('[data-close]'))closeDetail(pinned);else if(e.target.closest('[data-back]'))openEntry(byId.get(historyIds.pop()),true,anchor)};
-detail.onchange=e=>{if(e.target.id==='lvl'){level=+e.target.value;$('effect').textContent=selected.fx[level];place()}};
+const shelves = $('shelves');
+shelves.addEventListener('pointerover', event => {
+ const card = event.target.closest('[data-id]');
+ if (!card || card === anchor || pinned || !fine.matches || event.pointerType === 'touch') return;
+ openEntry(byId.get(Number(card.dataset.id)), false, card);
+});
+shelves.addEventListener('pointerout', event => {
+ const card = event.target.closest('[data-id]');
+ if (card && card === anchor && !pinned && !card.contains(event.relatedTarget)) closeDetail();
+});
+shelves.addEventListener('focusin', event => {
+ const card = event.target.closest('[data-id]');
+ if (!card || card === anchor || pinned || ignoreFocus || !fine.matches) return;
+ openEntry(byId.get(Number(card.dataset.id)), false, card);
+});
+shelves.addEventListener('focusout', event => {
+ const card = event.target.closest('[data-id]');
+ if (card && card === anchor && !pinned && !card.contains(event.relatedTarget)) closeDetail();
+});
+shelves.addEventListener('click',e=>{const el=e.target.closest('[data-id]');if(el)openEntry(byId.get(+el.dataset.id),true,el);if(e.target.id==='reset'){$('source').value='all';tier=0;$('search').value='';render()}});
+detail.onclick = event => {
+ if (!pinned) return;
+ const target = event.target.closest('[data-go], [data-close], [data-back]');
+ if (!target) return;
+ if (target.hasAttribute('data-close')) {
+  closeDetail(true);
+ } else if (target.hasAttribute('data-back')) {
+  openEntry(byId.get(historyIds.pop()), true, anchor);
+ } else {
+  historyIds.push(selected.id);
+  openEntry(byId.get(Number(target.dataset.go)), true, anchor);
+ }
+};
+detail.onchange=e=>{if(pinned&&e.target.id==='lvl'){level=+e.target.value;$('effect').textContent=selected.fx[level]}};
 shade.onclick=()=>closeDetail(true);
 $('kindNav').onclick=e=>{const b=e.target.closest('[data-kind]');if(b){closeDetail();kind=b.dataset.kind;render();$('kindNav').querySelector('[aria-pressed=true]').focus({preventScroll:true})}};
 $('tierTabs').onclick=e=>{const b=e.target.closest('[data-tier]');if(b){closeDetail();tier=+b.dataset.tier;render();$('tierTabs').querySelector('[aria-pressed=true]').focus({preventScroll:true})}};
